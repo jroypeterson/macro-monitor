@@ -2,13 +2,13 @@
   "schema_version": "1.2",
   "family_id": "construction_spending",
   "family_display_name": "Construction Spending",
-  "period": "2026-09",
-  "period_label": "September 2026",
-  "posted_at": "2026-12-01T09:45:23.219488+00:00",
+  "period": "2026-10",
+  "period_label": "October 2026",
+  "posted_at": "2026-12-02T08:30:40.916848+00:00",
   "source": "fred",
-  "source_fetched_at": "2026-12-01T09:45:22.215865+00:00",
-  "latest_observation_period": "2026-09",
-  "expected_observation_period": "2026-09",
+  "source_fetched_at": "2026-12-02T08:30:39.554448+00:00",
+  "latest_observation_period": "2026-10",
+  "expected_observation_period": "2026-10",
   "is_stale": false,
   "source_lag_minutes": null,
   "from_fallback_cache": false,
@@ -19,18 +19,18 @@
       "label": "Total construction spending (annualized)",
       "primary": {
         "transform": "yoy_pct",
-        "value": -2.6562483997900066,
-        "raw_value": 2186145.0
+        "value": -1.1350022153893913,
+        "raw_value": 2215704.0
       },
       "also_display": [
         {
           "transform": "mom_pct",
-          "value": -1.8510137947197025
+          "value": 1.6522999382021952
         }
       ],
       "prior_primary": {
         "transform": "yoy_pct",
-        "value": -0.653427438778531
+        "value": -2.9437184716886944
       },
       "display_unit": null,
       "definition": "Total Construction Spending (TTLCONS): dollar value of all construction put in place -- residential, nonresidential (incl. the data-center/manufacturing buildout), and public works."
@@ -41,14 +41,14 @@
       "id": "TLPRVCONS",
       "label": "Private construction",
       "transform": "yoy_pct",
-      "value": -3.8160728010936618,
+      "value": -1.9460100406181735,
       "prior": {
         "transform": "yoy_pct",
-        "value": -1.5885073641683345
+        "value": -4.257408895955694
       },
       "prior_3m": {
         "transform": "yoy_pct",
-        "value": -3.618227460304224
+        "value": -4.110150391345324
       },
       "tags": [],
       "definition": null
@@ -57,14 +57,14 @@
       "id": "TLNRESCONS",
       "label": "Nonresidential construction",
       "transform": "yoy_pct",
-      "value": 1.7976162396268425,
+      "value": 2.427637078476219,
       "prior": {
         "transform": "yoy_pct",
-        "value": 1.1672141623316312
+        "value": 2.0609931028760187
       },
       "prior_3m": {
         "transform": "yoy_pct",
-        "value": -0.8762300184291916
+        "value": 0.21563338179775293
       },
       "tags": [],
       "definition": null
@@ -74,13 +74,13 @@
   "context": {
     "anchor_series": "TTLCONS",
     "anchor_transform": "yoy_pct",
-    "zscore": -1.5219517444838677,
+    "zscore": 1.715351860949207,
     "zscore_kind": "delta",
     "zscore_lookback_years": 5,
     "trends": []
   },
   "charts": {
-    "main": "construction_10y_2026-09.png"
+    "main": "construction_10y_2026-10.png"
   },
   "agency_pdf_url": null
 }
