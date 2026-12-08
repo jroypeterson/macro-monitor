@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.2",
+  "family_id": "consumer_credit",
+  "family_display_name": "Consumer Credit",
+  "period": "2026-10",
+  "period_label": "October 2026",
+  "posted_at": "2026-12-08T00:19:29.162867+00:00",
+  "source": "fred",
+  "source_fetched_at": "2026-12-08T00:19:28.477090+00:00",
+  "latest_observation_period": "2026-10",
+  "expected_observation_period": "2026-10",
+  "is_stale": false,
+  "source_lag_minutes": null,
+  "from_fallback_cache": false,
+  "cache_age_hours": null,
+  "headline": [
+    {
+      "id": "TOTALSL",
+      "label": "Total consumer credit",
+      "primary": {
+        "transform": "yoy_pct",
+        "value": 2.8451882176373733,
+        "raw_value": 5224398.15
+      },
+      "also_display": [
+        {
+          "transform": "mom_pct",
+          "value": 0.11792452287826549
+        }
+      ],
+      "prior_primary": {
+        "transform": "yoy_pct",
+        "value": 2.8841124747620572
+      },
+      "display_unit": null,
+      "definition": "Total Consumer Credit (TOTALSL): outstanding consumer borrowing excluding mortgages (credit cards, auto loans, student loans) -- whether households are leveraging up or paying down."
+    }
+  ],
+  "components": [
+    {
+      "id": "REVOLSL",
+      "label": "Revolving credit (credit cards)",
+      "transform": "yoy_pct",
+      "value": 3.356276691282978,
+      "prior": {
+        "transform": "yoy_pct",
+        "value": 3.924832589336291
+      },
+      "prior_3m": {
+        "transform": "yoy_pct",
+        "value": 3.3583323506569673
+      },
+      "tags": [],
+      "definition": null
+    }
+  ],
+  "computed": [],
+  "context": {
+    "anchor_series": "TOTALSL",
+    "anchor_transform": "yoy_pct",
+    "zscore": 0.06704230584068158,
+    "zscore_kind": "delta",
+    "zscore_lookback_years": 5,
+    "trends": []
+  },
+  "charts": {
+    "main": "credit_10y_2026-10.png"
+  },
+  "agency_pdf_url": null
+}
