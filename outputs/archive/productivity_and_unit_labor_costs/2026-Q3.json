@@ -4,9 +4,9 @@
   "family_display_name": "Productivity & Unit Labor Costs",
   "period": "2026-Q3",
   "period_label": "Q3 2026",
-  "posted_at": "2026-12-08T07:01:56.814451+00:00",
+  "posted_at": "2026-12-08T22:14:06.720958+00:00",
   "source": "fred",
-  "source_fetched_at": "2026-12-08T07:01:55.088789+00:00",
+  "source_fetched_at": "2026-12-08T22:14:04.608201+00:00",
   "latest_observation_period": "2026-Q3",
   "expected_observation_period": "2026-Q3",
   "is_stale": false,
@@ -19,13 +19,13 @@
       "label": "Output per hour (nonfarm business)",
       "primary": {
         "transform": "yoy_pct",
-        "value": 2.057523605437628,
-        "raw_value": 121.922
+        "value": 2.388167146588094,
+        "raw_value": 122.317
       },
       "also_display": [
         {
           "transform": "qoq_pct_saar",
-          "value": 3.5545549214065053
+          "value": 4.903064913940147
         }
       ],
       "prior_primary": {
@@ -40,18 +40,18 @@
       "label": "Unit labor costs",
       "primary": {
         "transform": "yoy_pct",
-        "value": 2.386126063838545,
-        "raw_value": 124.393
+        "value": 1.772927058126328,
+        "raw_value": 123.648
       },
       "also_display": [
         {
           "transform": "qoq_pct_saar",
-          "value": -0.6628723351301158
+          "value": -2.047029905705011
         }
       ],
       "prior_primary": {
         "transform": "yoy_pct",
-        "value": 2.572545791315095
+        "value": 2.316526034163413
       },
       "display_unit": null,
       "definition": "Unit Labor Costs (ULCNFB): labor cost per unit of output, i.e. compensation growth minus productivity growth -- rising unit labor costs squeeze margins or get passed on as inflation."
@@ -62,7 +62,7 @@
   "context": {
     "anchor_series": "OPHNFB",
     "anchor_transform": "yoy_pct",
-    "zscore": -0.3812265933553001,
+    "zscore": -0.03385931564201086,
     "zscore_kind": "delta",
     "zscore_lookback_years": 5,
     "trends": []

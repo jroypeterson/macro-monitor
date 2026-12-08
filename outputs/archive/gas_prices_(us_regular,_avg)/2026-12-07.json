@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.2",
+  "family_id": "gas_prices_(us_regular,_avg)",
+  "family_display_name": "Gas Prices (US Regular, avg)",
+  "period": "2026-12-07",
+  "period_label": "Week ending Dec 07, 2026",
+  "posted_at": "2026-12-08T22:14:14.059336+00:00",
+  "source": "fred",
+  "source_fetched_at": "2026-12-08T22:14:13.161213+00:00",
+  "latest_observation_period": "2026-12-07",
+  "expected_observation_period": "2026-12-07",
+  "is_stale": false,
+  "source_lag_minutes": null,
+  "from_fallback_cache": false,
+  "cache_age_hours": null,
+  "headline": [
+    {
+      "id": "GASREGW",
+      "label": "US Regular ($/gal)",
+      "primary": {
+        "transform": "raw",
+        "value": 3.464,
+        "raw_value": 3.464
+      },
+      "also_display": [
+        {
+          "transform": "yoy_pct_weekly",
+          "value": 17.823129251700685
+        },
+        {
+          "transform": "mom_pct_weekly",
+          "value": -13.291614518147687
+        }
+      ],
+      "prior_primary": {
+        "transform": "raw",
+        "value": 3.505
+      },
+      "display_unit": null,
+      "definition": "Regular Gasoline Price (GASREGW): average US pump price per gallon, weekly -- the most visible household cost; moves consumer sentiment and headline CPI."
+    }
+  ],
+  "components": [],
+  "computed": [],
+  "context": {
+    "anchor_series": "GASREGW",
+    "anchor_transform": "yoy_pct_weekly",
+    "zscore": 0.17633299439067865,
+    "zscore_kind": "delta",
+    "zscore_lookback_years": 5,
+    "trends": []
+  },
+  "charts": {
+    "main": "gas_5y_2026-12-07.png"
+  },
+  "agency_pdf_url": null
+}
