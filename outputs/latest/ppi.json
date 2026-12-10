@@ -4,15 +4,15 @@
   "family_display_name": "PPI",
   "period": "2026-10",
   "period_label": "October 2026",
-  "posted_at": "2026-12-10T01:17:08.884120+00:00",
+  "posted_at": "2026-12-10T09:12:06.840711+00:00",
   "source": "fred",
-  "source_fetched_at": "2026-12-10T01:17:06.357832+00:00",
+  "source_fetched_at": "2026-12-10T09:12:04.300889+00:00",
   "latest_observation_period": "2026-10",
   "expected_observation_period": "2026-10",
   "is_stale": false,
   "source_lag_minutes": null,
   "from_fallback_cache": true,
-  "cache_age_hours": 19.98142873638889,
+  "cache_age_hours": 7.915487139722222,
   "headline": [
     {
       "id": "PPIFIS",
