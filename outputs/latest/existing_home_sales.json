@@ -2,13 +2,13 @@
   "schema_version": "1.2",
   "family_id": "existing_home_sales",
   "family_display_name": "Existing Home Sales",
-  "period": "2026-10",
-  "period_label": "October 2026",
-  "posted_at": "2026-12-09T05:19:24.178793+00:00",
+  "period": "2026-11",
+  "period_label": "November 2026",
+  "posted_at": "2026-12-10T01:18:13.762762+00:00",
   "source": "fred",
-  "source_fetched_at": "2026-12-09T05:19:12.875145+00:00",
-  "latest_observation_period": "2026-10",
-  "expected_observation_period": "2026-10",
+  "source_fetched_at": "2026-12-10T01:18:02.460638+00:00",
+  "latest_observation_period": "2026-11",
+  "expected_observation_period": "2026-11",
   "is_stale": false,
   "source_lag_minutes": null,
   "from_fallback_cache": false,
@@ -19,13 +19,13 @@
       "label": "Existing home sales (annualized rate)",
       "primary": {
         "transform": "yoy_pct",
-        "value": -8.75912408759124,
-        "raw_value": 3750000.0
+        "value": -14.66992665036675,
+        "raw_value": 3490000.0
       },
       "also_display": [
         {
           "transform": "mom_pct",
-          "value": -5.5415617128463435
+          "value": -6.182795698924726
         }
       ],
       "prior_primary": {
@@ -47,7 +47,7 @@
     "trends": []
   },
   "charts": {
-    "main": "existing_home_sales_10y_2026-10.png"
+    "main": "existing_home_sales_10y_2026-11.png"
   },
   "agency_pdf_url": null
 }
