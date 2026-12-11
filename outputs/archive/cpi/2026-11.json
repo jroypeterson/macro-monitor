@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.2",
+  "family_id": "cpi",
+  "family_display_name": "CPI",
+  "period": "2026-11",
+  "period_label": "November 2026",
+  "posted_at": "2026-12-11T04:08:27.502658+00:00",
+  "source": "fred",
+  "source_fetched_at": "2026-12-11T04:08:23.904235+00:00",
+  "latest_observation_period": "2026-11",
+  "expected_observation_period": "2026-11",
+  "is_stale": false,
+  "source_lag_minutes": null,
+  "from_fallback_cache": false,
+  "cache_age_hours": null,
+  "headline": [
+    {
+      "id": "CPIAUCSL",
+      "label": "Headline",
+      "primary": {
+        "transform": "annualized_mom",
+        "value": -0.9910955681214695,
+        "raw_value": 337.196
+      },
+      "also_display": [
+        {
+          "transform": "yoy_pct",
+          "value": 3.7325072370586687
+        },
+        {
+          "transform": "mom_pct",
+          "value": -0.08296886297098904
+        }
+      ],
+      "prior_primary": {
+        "transform": "annualized_mom",
+        "value": 4.285349399690319
+      },
+      "display_unit": null,
+      "definition": "Consumer Price Index, All Items (CPIAUCSL): the average change in prices urban consumers pay for a full basket of goods and services -- the headline inflation number."
+    },
+    {
+      "id": "CPILFESL",
+      "label": "Core",
+      "primary": {
+        "transform": "annualized_mom",
+        "value": 2.9772036473377783,
+        "raw_value": 340.732
+      },
+      "also_display": [
+        {
+          "transform": "yoy_pct",
+          "value": 2.926810112281486
+        },
+        {
+          "transform": "mom_pct",
+          "value": 0.24477787584584743
+        }
+      ],
+      "prior_primary": {
+        "transform": "annualized_mom",
+        "value": 3.613575469717456
+      },
+      "display_unit": null,
+      "definition": "Core CPI (CPILFESL): CPI excluding food and energy -- the less- volatile underlying inflation trend, watched more closely than headline for policy signal."
+    }
+  ],
+  "components": [
+    {
+      "id": "CUSR0000SAH1",
+      "label": "Shelter",
+      "transform": "yoy_pct",
+      "value": 3.7100262021643626,
+      "prior": {
+        "transform": "yoy_pct",
+        "value": null
+      },
+      "prior_3m": {
+        "transform": "yoy_pct",
+        "value": 3.034809785537229
+      },
+      "tags": [],
+      "definition": null
+    },
+    {
+      "id": "CUSR0000SAM2",
+      "label": "Medical care services",
+      "transform": "yoy_pct",
+      "value": 2.5116825165850454,
+      "prior": {
+        "transform": "yoy_pct",
+        "value": null
+      },
+      "prior_3m": {
+        "transform": "yoy_pct",
+        "value": 2.4780118200677714
+      },
+      "tags": [
+        "healthcare"
+      ],
+      "definition": null
+    },
+    {
+      "id": "CUSR0000SAM1",
+      "label": "Medical care commodities (drugs/equipment)",
+      "transform": "yoy_pct",
+      "value": -2.552971155021677,
+      "prior": {
+        "transform": "yoy_pct",
+        "value": null
+      },
+      "prior_3m": {
+        "transform": "yoy_pct",
+        "value": -2.685969749544659
+      },
+      "tags": [
+        "healthcare"
+      ],
+      "definition": null
+    },
+    {
+      "id": "CUSR0000SEMD",
+      "label": "Hospital & related services",
+      "transform": "yoy_pct",
+      "value": 5.542947917848617,
+      "prior": {
+        "transform": "yoy_pct",
+        "value": null
+      },
+      "prior_3m": {
+        "transform": "yoy_pct",
+        "value": 5.530616942909772
+      },
+      "tags": [
+        "healthcare"
+      ],
+      "definition": null
+    },
+    {
+      "id": "CUUR0000SEMC",
+      "label": "Professional services (physicians/dental)",
+      "transform": "yoy_pct",
+      "value": 3.558393954900718,
+      "prior": {
+        "transform": "yoy_pct",
+        "value": null
+      },
+      "prior_3m": {
+        "transform": "yoy_pct",
+        "value": 3.1691706832522426
+      },
+      "tags": [
+        "healthcare"
+      ],
+      "definition": null
+    },
+    {
+      "id": "CPIUFDSL",
+      "label": "Food",
+      "transform": "yoy_pct",
+      "value": 3.3839000426419075,
+      "prior": {
+        "transform": "yoy_pct",
+        "value": null
+      },
+      "prior_3m": {
+        "transform": "yoy_pct",
+        "value": 2.633598968709716
+      },
+      "tags": [],
+      "definition": null
+    },
+    {
+      "id": "CPIENGSL",
+      "label": "Energy",
+      "transform": "yoy_pct",
+      "value": 14.067198785868861,
+      "prior": {
+        "transform": "yoy_pct",
+        "value": null
+      },
+      "prior_3m": {
+        "transform": "yoy_pct",
+        "value": 16.049347026386364
+      },
+      "tags": [],
+      "definition": null
+    }
+  ],
+  "computed": [],
+  "context": {
+    "anchor_series": "CPIAUCSL",
+    "anchor_transform": "annualized_mom",
+    "zscore": -1.2255631645819764,
+    "zscore_kind": "delta",
+    "zscore_lookback_years": 5,
+    "trends": [
+      {
+        "label": "3mo annualized",
+        "value": 3.7200159070821304,
+        "window_months": 3,
+        "stat": "annualized_mom",
+        "transform": "annualized_mom",
+        "display_unit": null
+      },
+      {
+        "label": "6mo annualized",
+        "value": 1.9357466321856087,
+        "window_months": 6,
+        "stat": "annualized_mom",
+        "transform": "annualized_mom",
+        "display_unit": null
+      }
+    ]
+  },
+  "charts": {
+    "main": "cpi_5y_2026-11.png",
+    "long_history": "cpi_25y_2026-11.png",
+    "component_trends": "cpi_components_2026-11.png",
+    "hc_cpi_detail": "cpi_hc_detail_2026-11.png"
+  },
+  "agency_pdf_url": "https://www.bls.gov/news.release/pdf/cpi.pdf"
+}
