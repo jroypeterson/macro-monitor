@@ -13,8 +13,15 @@ name: Deploy site to GitHub Pages
 #   https://jroypeterson.github.io/macro-monitor/ahead_of_curve/   (readable/)
 #
 # Staging merges readable/ then outputs/ into _site (outputs/index.html wins as
-# the root landing page). Fires on pushes touching outputs/** or readable/** — incl.
-# the release/reconcile/calendar cron auto-commits, so the public site stays fresh.
+# the root landing page). Fires on a HUMAN push touching outputs/** or readable/**,
+# and twice a day on a schedule.
+#
+# The schedule is what keeps the site fresh. The release/reconcile/calendar crons
+# commit with the default GITHUB_TOKEN, and GitHub never starts a workflow from a
+# push made with that token, so their commits cannot fire the `push` trigger below.
+# Found 2026-12-11: the last deploy was 2026-11-13 (a human push) while the crons had
+# committed new outputs/ every day since; the public site was 28 days stale and
+# every run was green.
 # NOTE: only public, cited data lives here — never deploy positions/account/paid data.
 
 on:
@@ -24,6 +31,9 @@ on:
       - "outputs/**"
       - "readable/**"
       - ".github/workflows/pages_deploy.yml"
+  schedule:
+    - cron: "23 12 * * *"   # after the overnight polling and reconciliation commits
+    - cron: "23 22 * * *"   # after the US-session releases
   workflow_dispatch: {}
 
 # Only one Pages deploy at a time; cancel in-progress runs if a new
