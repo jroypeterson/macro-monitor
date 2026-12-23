@@ -4,9 +4,9 @@
   "family_display_name": "Housing Starts & Permits",
   "period": "2026-11",
   "period_label": "November 2026",
-  "posted_at": "2026-12-23T01:02:19.471684+00:00",
+  "posted_at": "2026-12-23T17:46:02.970786+00:00",
   "source": "fred",
-  "source_fetched_at": "2026-12-23T01:02:18.416942+00:00",
+  "source_fetched_at": "2026-12-23T17:46:01.877713+00:00",
   "latest_observation_period": "2026-11",
   "expected_observation_period": "2026-11",
   "is_stale": false,
@@ -40,13 +40,13 @@
       "label": "Building permits (annualized rate)",
       "primary": {
         "transform": "yoy_pct",
-        "value": -15.770862800565766,
-        "raw_value": 1191.0
+        "value": -14.144271570014144,
+        "raw_value": 1214.0
       },
       "also_display": [
         {
           "transform": "mom_pct",
-          "value": -8.172706245181182
+          "value": -6.3993831919815
         }
       ],
       "prior_primary": {

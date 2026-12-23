@@ -2,13 +2,13 @@
   "schema_version": "1.2",
   "family_id": "consumer_spending_\u2014_personal_consumption_expenditures_(pce)___personal_income_and_outlays",
   "family_display_name": "Consumer Spending \u2014 Personal Consumption Expenditures (PCE) / Personal Income & Outlays",
-  "period": "2026-10",
-  "period_label": "October 2026",
-  "posted_at": "2026-12-23T01:01:42.817870+00:00",
+  "period": "2026-11",
+  "period_label": "November 2026",
+  "posted_at": "2026-12-23T17:44:02.909555+00:00",
   "source": "fred",
-  "source_fetched_at": "2026-12-23T01:01:37.612594+00:00",
-  "latest_observation_period": "2026-10",
-  "expected_observation_period": "2026-10",
+  "source_fetched_at": "2026-12-23T17:43:57.621776+00:00",
+  "latest_observation_period": "2026-11",
+  "expected_observation_period": "2026-11",
   "is_stale": false,
   "source_lag_minutes": null,
   "from_fallback_cache": false,
@@ -19,18 +19,18 @@
       "label": "Real consumer spending \u2014 Real Personal Consumption Expenditures (real PCE)",
       "primary": {
         "transform": "yoy_pct",
-        "value": 2.5036623522248336,
-        "raw_value": 17003.0
+        "value": 2.541618017020353,
+        "raw_value": 17037.7
       },
       "also_display": [
         {
           "transform": "mom_pct",
-          "value": -0.03409999529654373
+          "value": 0.3392206170752976
         }
       ],
       "prior_primary": {
         "transform": "yoy_pct",
-        "value": 2.725032613422229
+        "value": 2.3656082518974664
       },
       "display_unit": null,
       "definition": "Real Personal Consumption Expenditures (PCEC96): inflation- adjusted consumer spending -- the volume of what households actually bought, the biggest block of GDP."
@@ -40,18 +40,18 @@
       "label": "Nominal consumer spending \u2014 Personal Consumption Expenditures (nominal PCE)",
       "primary": {
         "transform": "yoy_pct",
-        "value": 6.44354701741805,
-        "raw_value": 22562.2
+        "value": 6.386139079260311,
+        "raw_value": 22632.8
       },
       "also_display": [
         {
           "transform": "mom_pct",
-          "value": 0.2840214593991641
+          "value": 0.39612305099030465
         }
       ],
       "prior_primary": {
         "transform": "yoy_pct",
-        "value": 6.493266750289917
+        "value": 6.355324489064174
       },
       "display_unit": null,
       "definition": "Personal Consumption Expenditures (PCE): consumer spending in current dollars -- nominal outlays, before stripping out inflation."
@@ -61,22 +61,22 @@
       "label": "Headline PCE price index \u2014 Personal Consumption Expenditures inflation (PCEPI)",
       "primary": {
         "transform": "annualized_mom",
-        "value": 3.8772551676500955,
-        "raw_value": 132.703
+        "value": 0.6708646508437166,
+        "raw_value": 132.847
       },
       "also_display": [
         {
           "transform": "yoy_pct",
-          "value": 3.844588778464675
+          "value": 3.750244054824492
         },
         {
           "transform": "mom_pct",
-          "value": 0.3175011150336804
+          "value": 0.05573422307247888
         }
       ],
       "prior_primary": {
         "transform": "annualized_mom",
-        "value": 6.166577322811739
+        "value": 4.120349854347061
       },
       "display_unit": null,
       "definition": "PCE Price Index (PCEPI): the Fed's preferred headline inflation gauge -- broader than CPI and re-weights as spending patterns shift."
@@ -86,22 +86,22 @@
       "label": "Core PCE price index \u2014 ex food & energy (PCEPILFE)",
       "primary": {
         "transform": "annualized_mom",
-        "value": 3.567330573314065,
-        "raw_value": 131.312
+        "value": 2.9902804132877048,
+        "raw_value": 131.71
       },
       "also_display": [
         {
           "transform": "yoy_pct",
-          "value": 3.26111744583808
+          "value": 3.4130791517159587
         },
         {
           "transform": "mom_pct",
-          "value": 0.29252495627400954
+          "value": 0.24583862939255852
         }
       ],
       "prior_primary": {
         "transform": "annualized_mom",
-        "value": 3.969127283231977
+        "value": 3.8217370936264095
       },
       "display_unit": null,
       "definition": "Core PCE Price Index (PCEPILFE): PCE inflation excluding food and energy -- the specific number the Fed's 2% inflation target refers to."
@@ -112,14 +112,14 @@
       "id": "PI",
       "label": "Personal income (PI)",
       "transform": "yoy_pct",
-      "value": 4.812281946995034,
+      "value": 4.812318097817547,
       "prior": {
         "transform": "yoy_pct",
-        "value": 4.143221737349134
+        "value": 4.866360969967354
       },
       "prior_3m": {
         "transform": "yoy_pct",
-        "value": 4.3728750601711
+        "value": 4.314382659435156
       },
       "tags": [],
       "definition": null
@@ -128,14 +128,14 @@
       "id": "PSAVERT",
       "label": "Personal saving rate (PSAVERT)",
       "transform": "raw",
-      "value": 4.1,
+      "value": 4.2,
       "prior": {
         "transform": "raw",
-        "value": 3.6
+        "value": 4.3
       },
       "prior_3m": {
         "transform": "raw",
-        "value": 4.4
+        "value": 4.0
       },
       "tags": [],
       "definition": null
@@ -144,14 +144,14 @@
       "id": "DSPIC96",
       "label": "Real disposable personal income (real DPI)",
       "transform": "yoy_pct",
-      "value": 1.6066356971444762,
+      "value": 1.6894212015493126,
       "prior": {
         "transform": "yoy_pct",
-        "value": 0.9608249462696561
+        "value": 1.5769137623566243
       },
       "prior_3m": {
         "transform": "yoy_pct",
-        "value": 1.3756310486982226
+        "value": 1.3068119291295366
       },
       "tags": [],
       "definition": null
@@ -161,13 +161,13 @@
   "context": {
     "anchor_series": "PCEPI",
     "anchor_transform": "annualized_mom",
-    "zscore": -0.7922524131716906,
+    "zscore": -1.1737196539234187,
     "zscore_kind": "delta",
     "zscore_lookback_years": 5,
     "trends": [
       {
         "label": "3mo annualized",
-        "value": 4.709538516517009,
+        "value": 3.7340883910924383,
         "window_months": 3,
         "stat": "annualized_mom",
         "transform": "annualized_mom",
@@ -175,7 +175,7 @@
       },
       {
         "label": "6mo annualized",
-        "value": 3.1327042446896103,
+        "value": 2.462380406668929,
         "window_months": 6,
         "stat": "annualized_mom",
         "transform": "annualized_mom",
@@ -184,10 +184,10 @@
     ]
   },
   "charts": {
-    "main": "pce_consumer_spending_2026-10.png",
-    "inflation": "pce_inflation_2026-10.png",
-    "long_history": "pce_25y_2026-10.png",
-    "consumer_capacity": "consumer_capacity_2026-10.png"
+    "main": "pce_consumer_spending_2026-11.png",
+    "inflation": "pce_inflation_2026-11.png",
+    "long_history": "pce_25y_2026-11.png",
+    "consumer_capacity": "consumer_capacity_2026-11.png"
   },
   "agency_pdf_url": null
 }
